@@ -1,0 +1,123 @@
+STRINGS DE BUSCA – RSL IA generativa e TEA (protocolo v2, 09/11/2026)
+Copiem daqui para as bases (aspas retas). Registrem data e nº de resultados no Quadro 4.4 do protocolo.
+
+==============================================================================
+QUADRO 1 – STRING BASE E OPERADORES BOOLEANOS
+==============================================================================
+( autis* OR asperger* )
+AND
+( "generative AI" OR "generative artificial intelligence" OR GenAI
+  OR "large language model*" OR LLM* OR ChatGPT OR GPT* OR Gemini OR LLaMA
+  OR "text-to-image" OR "diffusion model*" OR "stable diffusion" OR "DALL-E"
+  OR Midjourney OR "AI-generated" OR AIGC OR "content generation" )
+AND
+( educat* OR teach* OR school* OR classroom* OR student* OR tutor* OR learner*
+  OR "special education" OR intervention* OR "social stor*" OR "social narrative*"
+  OR storyboard* OR "visual support*" OR "visual schedule*" OR pictogram*
+  OR "lesson plan*" OR "learning material*" OR "educational material*"
+  OR "teaching material*" OR "learning environment*" OR "emotional learning"
+  OR "social learning" OR "language learning" OR IEP OR "individuali?ed education*"
+  OR personali?ation OR personali?ed )
+
+Como rodar: referência conceitual; não é colada em nenhuma base. Cada base usa a sua versão abaixo.
+
+==============================================================================
+QUADRO 2 – STRING UTILIZADA NA SCOPUS
+==============================================================================
+TITLE-ABS-KEY ( autis* OR asperger* )
+AND TITLE-ABS-KEY ( "generative AI" OR "generative artificial intelligence" OR genai
+  OR "large language model*" OR llm* OR chatgpt OR gpt* OR gemini OR llama
+  OR "text-to-image" OR "diffusion model*" OR "stable diffusion" OR "dall-e"
+  OR midjourney OR "AI-generated" OR aigc OR "content generation" )
+AND TITLE-ABS-KEY ( educat* OR teach* OR school* OR classroom* OR student* OR tutor*
+  OR learner* OR "special education" OR intervention* OR "social stor*"
+  OR "social narrative*" OR storyboard* OR "visual support*" OR "visual schedule*"
+  OR pictogram* OR "lesson plan*" OR "learning material*" OR "educational material*"
+  OR "teaching material*" OR "learning environment*" OR "emotional learning"
+  OR "social learning" OR "language learning" OR iep OR "individuali?ed education*"
+  OR personali?ation OR personali?ed )
+AND PUBYEAR > 2019 AND PUBYEAR < 2027
+AND ( LIMIT-TO ( DOCTYPE , "ar" ) OR LIMIT-TO ( DOCTYPE , "cp" ) )
+AND ( LIMIT-TO ( LANGUAGE , "English" ) OR LIMIT-TO ( LANGUAGE , "Portuguese" ) )
+
+Como rodar: Scopus → Search → Advanced document search; colar a string inteira e clicar em Search. Os filtros de ano, tipo (artigo e conferência) e idioma já estão na string.
+
+==============================================================================
+QUADRO 3 – STRING UTILIZADA NA IEEE XPLORE
+==============================================================================
+(autis* OR asperger)
+AND ("generative AI" OR "generative artificial intelligence" OR "large language model"
+  OR "large language models" OR LLM OR LLMs OR ChatGPT OR GPT OR Gemini OR LLaMA
+  OR "text-to-image" OR "diffusion model" OR "stable diffusion" OR "AI-generated"
+  OR AIGC OR "content generation")
+AND (educat* OR teaching OR school OR classroom OR student OR tutor OR learner
+  OR "special education" OR intervention OR "social stor*" OR "social narrative"
+  OR storyboard OR "visual support*" OR "visual schedule" OR pictogram
+  OR "lesson plan" OR "learning material" OR "educational material"
+  OR "teaching material" OR "learning environment" OR "emotional learning"
+  OR "social learning" OR "language learning" OR IEP OR personalization
+  OR personalized)
+
+Como rodar: Advanced Search → aba Command Search; colar e buscar. Depois, filtrar Year 2020–2026 e Conferences + Journals. A IEEE aceita no máximo 10 curingas (*) por busca e encontra plurais e variações britânico/americano sozinha; por isso esta versão tem só 4 curingas. Teste em 09/11/2026: 70 resultados (2020–2026).
+
+==============================================================================
+QUADRO 4 – STRING UTILIZADA NA ACM DIGITAL LIBRARY
+==============================================================================
+[Linha 1 – campo Abstract]
+autism OR autistic OR asperger
+
+[Linha 2 – campo Abstract – AND]
+"generative AI" OR "generative artificial intelligence"
+  OR "large language model" OR "large language models" OR LLM OR LLMs OR ChatGPT
+  OR GPT OR Gemini OR LLaMA OR "text-to-image" OR "diffusion model"
+  OR "stable diffusion" OR "AI-generated" OR AIGC OR "content generation"
+
+[Linha 3 – campo Abstract – AND]
+education OR teaching OR school OR classroom OR student OR students OR tutor
+  OR learner OR learners OR "special education" OR intervention OR "social story"
+  OR "social stories" OR "social narrative" OR storyboard OR "visual support"
+  OR "visual schedule" OR pictogram OR "lesson plan" OR "learning material"
+  OR "educational material" OR "teaching material" OR "learning environment"
+  OR "emotional learning" OR "social learning" OR "language learning"
+  OR IEP OR personalization OR personalized
+
+Como rodar: Advanced Search; criar três linhas, todas com o campo Abstract e ligadas por AND, e colar um grupo em cada linha. Filtros: Publication Date 2020–2026; Content Type: Research Article. Se a busca vier vazia ou com erro, troquem o campo para Title e repitam, somando os resultados.
+
+==============================================================================
+QUADRO 5 – STRING UTILIZADA NA ERIC
+==============================================================================
+(autis* OR asperger) AND ("generative AI" OR "generative artificial intelligence"
+  OR "large language model" OR "large language models" OR LLM OR ChatGPT OR GPT
+  OR "text-to-image" OR "AI-generated") AND (education OR teaching OR school
+  OR classroom OR student* OR learner* OR tutor* OR "special education"
+  OR intervention OR "social story" OR "social stories" OR "visual support"
+  OR "learning material" OR "educational material" OR IEP OR personalization)
+
+Como rodar: eric.ed.gov, caixa de busca principal; marcar Peer reviewed only e limitar as datas a 2020–2026. A ERIC é uma base de educação: termos técnicos de IA são menos frequentes ali, então esta versão é mais curta.
+
+==============================================================================
+QUADRO 6 – STRINGS UTILIZADAS NA SBC-OPENLIB (SOL) E NA RBIE
+==============================================================================
+[Português]
+(autismo OR autista OR TEA) AND ("inteligência artificial generativa"
+  OR "IA generativa" OR "modelo de linguagem" OR "modelos de linguagem"
+  OR LLM OR ChatGPT OR GPT OR "geração de conteúdo")
+
+[Inglês]
+(autism OR autistic OR ASD) AND ("generative AI" OR "large language model"
+  OR LLM OR ChatGPT OR GPT)
+
+[Se o buscador não aceitar booleanos: rodar cada par e unir os resultados]
+autismo "IA generativa" | autismo ChatGPT | autismo "modelo de linguagem" |
+autismo LLM | TEA "IA generativa" | TEA ChatGPT | autism generative | autism LLM
+
+Como rodar: a busca geral da SOL exige login; por isso as duas versões são rodadas na busca de cada evento (sol.sbc.org.br/index.php/<evento>/search), com data a partir de 2020. Aqui a sigla ASD fica, porque sem ela o estudo do SBSI 2025 não aparece. Na execução de 09/11/2026 foram consultados 20 eventos (SBIE, WIE, WCBIE, CTRLE, SBSI, IHC, WebMedia, SBGames, WEI, EduComp, SBCAS, ENIAC, STIL, BreSci, SBSC, ERBASE, SBES, CBIE, JAIE, ERI). O buscador da RBIE não retornou resultados nem para termos genéricos (como gamificação); por isso a RBIE foi verificada manualmente, edição por edição (2020–2026).
+
+==============================================================================
+QUADRO 7 – STRING UTILIZADA NO GOOGLE SCHOLAR (BUSCA COMPLEMENTAR)
+==============================================================================
+autism ("generative AI" OR "large language model" OR ChatGPT OR "text-to-image")
+("social story" OR education OR "learning material" OR IEP OR teacher)
+
+Como rodar: o Google Scholar aceita no máximo 256 caracteres e não aceita curingas. Limitar a 2020–2026 e analisar os 200 primeiros resultados por relevância. O programa Publish or Perish exporta esses resultados em RIS. Declarar no PRISMA como busca complementar.
+
